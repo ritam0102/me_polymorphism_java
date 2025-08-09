@@ -78,6 +78,5 @@ public class AndroidHandler {
         // Logic to actually send the message to the user. It may happen through some queueing mechanism.
         // Out of syllabus for this exercise :')
         System.out.println("Image"  + message + " delivered successfully.");
-    }
-    
+    }   
 }

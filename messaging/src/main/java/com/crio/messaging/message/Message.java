@@ -59,6 +59,4 @@ public class Message {
         return "Message [messageId=" + messageId + ", messageStatus="
                 + messageStatus + ", receiverId=" + receiverId + ", senderId=" + senderId + "]";
     }
-
-
 }
